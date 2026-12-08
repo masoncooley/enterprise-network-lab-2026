@@ -6,6 +6,8 @@
 
 The goal of this lab is to design and configure a small enterprise network for a fictional organization using Cisco Packet Tracer. The network is segmented into separate user, server, management, and guest VLANs, with Layer 3 routing and access control used to manage communication between networks.
 
+[Complete lab Packet Tracer file](lab_v2.pkt)
+
 We will:
 - Define the fictional company and its requirements
 - Create the physical network topology
